@@ -1,0 +1,17 @@
+C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\FashionAnalyticsApplication.java
+C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\entity\Article.java
+C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\entity\Transaction.java
+C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\controller\PredictionController.java
+C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\service\DashboardService.java
+C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\controller\DashboardController.java
+C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\controller\CustomerController.java
+C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\entity\Customer.java
+C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\controller\MLController.java
+C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\controller\SalesController.java
+C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\dto\SalesData.java
+C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\service\MLService.java
+C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\repository\CustomerRepository.java
+C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\dto\DashboardKPI.java
+C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\repository\ArticleRepository.java
+C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\repository\TransactionRepository.java
+C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\dto\CategoryData.java
