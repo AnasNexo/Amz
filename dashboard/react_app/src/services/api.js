@@ -196,4 +196,49 @@ export const recommendationAPI = {
   },
 };
 
+// AI Assistant API calls
+export const aiAssistantAPI = {
+  // Send chat message
+  sendMessage: async (message, sessionId) => {
+    const response = await api.post('/ai-assistant/chat', {
+      message,
+      sessionId
+    });
+    return response.data;
+  },
+
+  // Get AI insights
+  getInsights: async (category) => {
+    const response = await api.get(`/ai-assistant/insights${category ? `?category=${category}` : ''}`);
+    return response.data;
+  },
+
+  // Analyze data
+  analyzeData: async (analysisType, data) => {
+    const response = await api.post('/ai-assistant/analyze', {
+      type: analysisType,
+      data
+    });
+    return response.data;
+  },
+
+  // Get suggestions
+  getSuggestions: async (context) => {
+    const response = await api.get(`/ai-assistant/suggestions${context ? `?context=${context}` : ''}`);
+    return response.data;
+  },
+
+  // Clear session
+  clearSession: async (sessionId) => {
+    const response = await api.delete(`/ai-assistant/session/${sessionId}`);
+    return response.data;
+  },
+
+  // Get AI capabilities
+  getCapabilities: async () => {
+    const response = await api.get('/ai-assistant/capabilities');
+    return response.data;
+  }
+};
+
 export default api;

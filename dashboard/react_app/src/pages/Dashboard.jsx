@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import KPIcard from '../components/KPIcard'
+import AIInsights from '../components/AIInsights'
 import { dashboardAPI } from '../services/api'
 import {
   LineChart,
@@ -111,52 +112,60 @@ function Dashboard() {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4">
-        {kpis.map((kpi, index) => (
-          <KPIcard 
-            key={index}
-            title={kpi.title} 
-            value={kpi.value} 
-            subtitle={kpi.subtitle} 
-          />
-        ))}
-      </div>
+      <div className="grid grid-cols-1 xl:grid-cols-3 gap-6">
+        <div className="xl:col-span-2">
+          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-2 gap-4">
+            {kpis.map((kpi, index) => (
+              <KPIcard 
+                key={index}
+                title={kpi.title} 
+                value={kpi.value} 
+                subtitle={kpi.subtitle} 
+              />
+            ))}
+          </div>
 
-      <div className="grid grid-cols-1 xl:grid-cols-2 gap-6">
-        <div className="bg-white rounded-2xl shadow-sm p-5">
-          <h2 className="text-xl font-semibold text-gray-800 mb-4">Monthly Sales</h2>
-          <div className="h-80 min-h-[320px] w-full">
-            <ResponsiveContainer width="100%" height={320}>
-              <LineChart data={salesData}>
-                <CartesianGrid strokeDasharray="3 3" />
-                <XAxis dataKey="period" />
-                <YAxis />
-                <Tooltip />
-                <Line type="monotone" dataKey="sales" stroke="#3b82f6" strokeWidth={2} />
-              </LineChart>
-            </ResponsiveContainer>
+          <div className="grid grid-cols-1 xl:grid-cols-2 gap-6 mt-6">
+            <div className="bg-white rounded-2xl shadow-sm p-5">
+              <h2 className="text-xl font-semibold text-gray-800 mb-4">Monthly Sales</h2>
+              <div className="h-80 min-h-[320px] w-full">
+                <ResponsiveContainer width="100%" height={320}>
+                  <LineChart data={salesData}>
+                    <CartesianGrid strokeDasharray="3 3" />
+                    <XAxis dataKey="period" />
+                    <YAxis />
+                    <Tooltip />
+                    <Line type="monotone" dataKey="sales" stroke="#3b82f6" strokeWidth={2} />
+                  </LineChart>
+                </ResponsiveContainer>
+              </div>
+            </div>
+
+            <div className="bg-white rounded-2xl shadow-sm p-5">
+              <h2 className="text-xl font-semibold text-gray-800 mb-4">Revenue by Category</h2>
+              <div className="h-80 min-h-[320px] w-full">
+                <ResponsiveContainer width="100%" height={320}>
+                  <BarChart data={categoryData}>
+                    <CartesianGrid strokeDasharray="3 3" />
+                    <XAxis dataKey="category" />
+                    <YAxis />
+                    <Tooltip 
+                      formatter={(value) => [`$${(value / 1000).toFixed(0)}K`, 'Revenue']}
+                    />
+                    <Bar 
+                      dataKey="revenue" 
+                      radius={[8, 8, 0, 0]}
+                      fill="#10b981"
+                    />
+                  </BarChart>
+                </ResponsiveContainer>
+              </div>
+            </div>
           </div>
         </div>
 
-        <div className="bg-white rounded-2xl shadow-sm p-5">
-          <h2 className="text-xl font-semibold text-gray-800 mb-4">Revenue by Category</h2>
-          <div className="h-80 min-h-[320px] w-full">
-            <ResponsiveContainer width="100%" height={320}>
-              <BarChart data={categoryData}>
-                <CartesianGrid strokeDasharray="3 3" />
-                <XAxis dataKey="category" />
-                <YAxis />
-                <Tooltip 
-                  formatter={(value) => [`$${(value / 1000).toFixed(0)}K`, 'Revenue']}
-                />
-                <Bar 
-                  dataKey="revenue" 
-                  radius={[8, 8, 0, 0]}
-                  fill="#10b981"
-                />
-              </BarChart>
-            </ResponsiveContainer>
-          </div>
+        <div className="xl:col-span-1">
+          <AIInsights category="general" context="dashboard" />
         </div>
       </div>
     </div>

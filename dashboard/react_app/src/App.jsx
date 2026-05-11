@@ -8,6 +8,7 @@ import Predictions from './pages/Predictions'
 import Recommendations from './pages/Recommendations'
 import MLDashboard from './pages/MLDashboard'
 import TestAPI from './components/TestAPI'
+import AIAssistant from './components/AIAssistant'
 
 function App() {
   return (
@@ -29,6 +30,8 @@ function App() {
           </Routes>
         </main>
       </div>
+
+      <AIAssistant />
     </div>
   )
 }

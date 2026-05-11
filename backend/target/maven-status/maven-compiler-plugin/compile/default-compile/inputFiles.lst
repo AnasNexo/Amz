@@ -11,6 +11,8 @@ C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-En
 C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\dto\SalesData.java
 C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\service\MLService.java
 C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\repository\CustomerRepository.java
+C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\controller\AIAssistantController.java
+C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\service\AIAssistantService.java
 C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\dto\DashboardKPI.java
 C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\repository\ArticleRepository.java
 C:\Users\Anas Karim\Desktop\aibi\End-to-End-Data-Analytics-and-Recommendation-Engine-with-Interactive-BI-Visualization-main\backend\src\main\java\com\sheinpulse\repository\TransactionRepository.java

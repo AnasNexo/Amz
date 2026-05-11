@@ -10,10 +10,12 @@ com\sheinpulse\controller\MLController.class
 com\sheinpulse\controller\PredictionController$DemandPrediction.class
 com\sheinpulse\controller\PredictionController.class
 com\sheinpulse\entity\Article.class
+com\sheinpulse\service\AIAssistantService.class
 com\sheinpulse\dto\SalesData.class
 com\sheinpulse\entity\Customer.class
 com\sheinpulse\repository\ArticleRepository.class
 com\sheinpulse\controller\CustomerController$CustomerAnalytics.class
+com\sheinpulse\controller\AIAssistantController.class
 com\sheinpulse\controller\SalesController.class
 com\sheinpulse\FashionAnalyticsApplication$1.class
 com\sheinpulse\controller\DashboardController$DashboardOverview.class
